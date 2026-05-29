@@ -1,0 +1,29 @@
+SQL Mini Project - Execution Guide
+
+How to Run This Project:
+
+Step 1: Create Database
+Open and run: 01_create_schema.sql
+
+Step 2: Insert Data
+Open and run: DataInsertionQueries.sql
+
+Step 3: Run Query Files (in this order)
+1. level_01_basics.sql
+2. level_02_filtering_formatting.sql
+3. level_03_aggregations.sql
+4. level_04_joins.sql
+5. level_05_subqueries.sql
+6. level_06_set_operations.sql
+
+How to Run Each File:
+1. Open MySQL Workbench 8
+2. File → Open SQL Script
+3. Select the file
+4. Click Execute button or press Ctrl+Shift+Enter
+
+To Start Over:
+Run this command: DROP DATABASE IF EXISTS retail_store;
+Then start from Step 1.
+
+Database Name: retail_store

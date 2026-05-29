@@ -1,0 +1,47 @@
+# MySQL Workbench
+*.mwb.bak
+*.mwb.beforefix
+
+# MySQL dumps
+*.sql.backup
+*.sql.bak
+
+# Database connection files
+*.cnf
+my.cnf
+
+# Logs
+*.log
+mysql-error.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Personal notes
+notes.txt
+TODO.txt
+scratch.sql
